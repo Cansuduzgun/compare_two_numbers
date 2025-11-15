@@ -1,0 +1,22 @@
+#include <stdio.h>
+#include <stdlib.h>
+int main(){
+int number1,number2;
+printf("Please enter 2 numbers to compare:\n");
+scanf("%d\n %d",&number1,&number2);
+
+if(number1>number2){
+   printf("%d is greater than %d\n",number1,number2);
+   }
+else if(number1<number2){
+    printf("%d is less than %d\n",number1,number2);
+}else {
+    printf("%d is equal to %d\n",number1,number2);
+}
+return 0;
+}
+
+
+
+
+   
